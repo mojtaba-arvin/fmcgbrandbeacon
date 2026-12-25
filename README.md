@@ -1,18 +1,23 @@
-# GitHub Repository Bootstrap
+# FMCGBrandBeacon
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+**Historical consolidation reference — not a separate active product.**
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+This repository preserves the context of a historical FMCG marketing and consumer-intelligence concept. That concept is consolidated into [ConsumerInsightMesh](https://github.com/mojtaba-arvin/consumerinsightmesh), the canonical active repository for FMCG marketing and consumer intelligence.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The historical concept covered the interpretation of sales, consumer, market-research, campaign, promotion, distribution, brand-tracking, competitor, and social signals. Its purpose was to help marketing and brand teams understand performance and inform brand, budget, campaign, and channel decisions.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+This repository does not establish a parallel product roadmap or claim that every historical requirement has already been transferred and verified in the canonical repository. Any remaining unique requirement should be checked against the canonical product documentation before it is treated as current scope.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Historical product overview](docs/product/overview.md)
+- [Historical scope and consolidation boundary](docs/product/scope.md)
+- [Historical competitive landscape](docs/product/competitive-landscape.md)
+- [Historical naming status](docs/product/naming.md)
+- [Consolidation verification questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not a separate product implementation or roadmap.
 
 ## Why this exists
 
